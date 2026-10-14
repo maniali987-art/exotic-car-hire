@@ -1,0 +1,220 @@
+.wa-widget-wrapper {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  z-index: 99999;
+  font-family: inherit;
+}
+
+/* Floating WhatsApp Circular Button with Pulse & Wave animation */
+.wa-floating-btn {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #25d366; /* WhatsApp Official Green */
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  position: relative;
+}
+
+/* Subtly pulse effect to draw user attention */
+.wa-floating-btn::before {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background-color: #25d366;
+  opacity: 0.4;
+  z-index: -1;
+  animation: waPulse 2s infinite ease-out;
+}
+
+@keyframes waPulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.5;
+  }
+  100% {
+    transform: scale(1.4);
+    opacity: 0;
+  }
+}
+
+.wa-floating-btn:hover {
+  transform: scale(1.08);
+  box-shadow: 0 6px 20px rgba(37, 211, 102, 0.45);
+}
+
+.wa-main-svg {
+  display: block;
+}
+
+/* Chat Popup Window */
+.wa-chat-box {
+  position: absolute;
+  bottom: 75px;
+  right: 0;
+  width: 320px;
+  background-color: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  animation: waFadeIn 0.25s ease-out;
+}
+
+@keyframes waFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Header */
+.wa-header {
+  background-color: #075e54;
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #ffffff;
+}
+
+.wa-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.wa-avatar-wrap {
+  position: relative;
+  width: 44px;
+  height: 44px;
+}
+
+.wa-avatar {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.wa-online-dot {
+  position: absolute;
+  bottom: 2px;
+  right: 2px;
+  width: 10px;
+  height: 10px;
+  background-color: #4ade80;
+  border: 2px solid #075e54;
+  border-radius: 50%;
+}
+
+.wa-info h4 {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.wa-info p {
+  margin: 2px 0 0;
+  font-size: 0.75rem;
+  opacity: 0.85;
+}
+
+.wa-close-btn {
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 16px;
+  cursor: pointer;
+  opacity: 0.8;
+  padding: 4px;
+}
+
+.wa-close-btn:hover {
+  opacity: 1;
+}
+
+/* Chat Message Body */
+.wa-body {
+  background-color: #e5ddd5;
+  background-image: radial-gradient(#d3c6b8 1px, transparent 1px);
+  background-size: 12px 12px;
+  padding: 20px 16px;
+}
+
+.wa-message-bubble {
+  background-color: #ffffff;
+  padding: 12px 14px;
+  border-radius: 0 10px 10px 10px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  position: relative;
+  max-width: 90%;
+}
+
+.wa-sender {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #8c8c8c;
+  margin-bottom: 4px;
+}
+
+.wa-message-bubble p {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.4;
+  color: #111827;
+}
+
+.wa-time {
+  display: block;
+  font-size: 0.68rem;
+  color: #9ca3af;
+  text-align: right;
+  margin-top: 6px;
+}
+
+/* Footer & Button with inside icon style */
+.wa-footer {
+  background-color: #ffffff;
+  padding: 14px 16px;
+}
+
+.wa-start-chat-btn {
+  width: 100%;
+  background-color: #25d366;
+  color: #ffffff;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 16px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.wa-btn-svg {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.wa-start-chat-btn:hover {
+  background-color: #1eb954;
+}

@@ -1,0 +1,129 @@
+.testimonials-section {
+  padding: 85px 20px;
+  background-color: #0d1117; /* Dark theme matching your website */
+  color: #ffffff;
+}
+
+.testimonials-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.testimonials-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.sub-tag {
+  display: block;
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #00bcd4;
+  margin-bottom: 8px;
+}
+
+.testimonials-header h2 {
+  font-size: 2.3rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.testimonial-card {
+  background-color: #141923;
+  border: 1px solid #232b38;
+  border-radius: 12px;
+  padding: 35px 25px 30px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+  border-color: #00bcd4;
+}
+
+.client-flag-wrap {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  background-color: #1a2230;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  border: 1px solid #2b3648;
+}
+
+.client-flag {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.client-review {
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: #94a3b8;
+  margin-bottom: 25px;
+  flex-grow: 1;
+}
+
+.client-meta {
+  margin-top: auto;
+}
+
+.client-name {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+
+.client-country {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #00bcd4;
+}
+
+/* Pagination Dots */
+.testimonial-dots {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.testi-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: none;
+  background-color: #2b3648;
+  cursor: pointer;
+  padding: 0;
+  transition: all 0.3s ease;
+}
+
+.testi-dot.active {
+  background-color: #00bcd4;
+  transform: scale(1.35);
+  box-shadow: 0 0 8px rgba(0, 188, 212, 0.6);
+}
+
+@media (max-width: 768px) {
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+}

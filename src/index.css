@@ -11,3 +11,898 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+.App-div{
+  background-color: #473b3b;
+}
+.contact1{
+  background-color: orange;
+  color: red;
+  height: 60px;
+  width: 30;
+}
+/* .navbar-test{
+  background-color: #988989;
+} */
+ html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px; /* Is se anchor link click karne par heading navbar ke peeche nahi chhupegi */
+}
+.navbar-test {
+  display: flex !important;
+  flex-direction: row !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  padding: 1rem 2.5rem;
+  background-color: #2b2626;
+  width: 100%;
+  box-sizing: border-box;
+}
+.navbar-div {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.navbar-logo-highlight {
+  color: #0ea5e9;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 2rem;
+}
+
+.navbar-link {
+  color: #0ea5e9;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+#navbar-btn {
+  background-color: #0ea5e9;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1.4rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.navbar {
+  position: fixed;       /* Navbar ko screen par fix karta hai */
+  top: 0;                /* Bilkul top par set karein */
+  left: 0;               /* Left corner se align karein */
+  width: 100%;           /* Poori screen ki width le */
+  z-index: 1000;         /* Dusre elements (Hero, images) ke upar dikhayi de */
+  
+  /* Background color zaroori hai taake peeche ka content scroll hone par mix na ho */
+  background-color: #1a1e24; 
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3); /* Halke se shadow ke liye */
+}
+/* ==================== FOOTER STYLING ==================== */
+.footer-container {
+  background-color: #050505;
+  color: #ffffff;
+  padding: 4.5rem 2rem 1.5rem 2rem;
+  border-top: 1px solid #1a1a1a;
+  font-family: inherit;
+}
+
+.footer-content {
+  max-width: 1150px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 4rem;
+  flex-wrap: wrap;
+}
+
+.footer-col {
+  flex: 1;
+  min-width: 280px;
+}
+
+/* Brand Section */
+.footer-logo {
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  margin-bottom: 1.2rem;
+}
+
+.footer-logo .logo-highlight {
+  color: #0ea5e9;
+}
+
+.footer-desc {
+  color: #9ca3af;
+  line-height: 1.7;
+  font-size: 0.95rem;
+  margin-bottom: 1.8rem;
+  max-width: 440px;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 1rem;
+}
+
+.social-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #171717;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  text-decoration: none;
+  border: 1px solid #262626;
+  transition: all 0.25s ease;
+}
+
+.social-icon:hover {
+  background-color: #0ea5e9;
+  border-color: #0ea5e9;
+  transform: translateY(-3px);
+}
+
+/* Contact Section */
+.footer-heading {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: 1.6rem;
+  color: #f3f4f6;
+}
+
+.contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.contact-list li {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: #d1d5db;
+  font-size: 0.95rem;
+}
+
+.contact-list a {
+  color: #d1d5db;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.contact-list a:hover {
+  color: #0ea5e9;
+}
+
+.contact-icon {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* Copyright Row */
+.footer-bottom {
+  max-width: 1150px;
+  margin: 3.5rem auto 0 auto;
+  padding-top: 1.5rem;
+  border-top: 1px solid #1c1c1c;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+/* hero.css */
+
+.hero-section {
+  position: relative;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  /* Unsplash se sample luxury car image */
+  background: url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+  color: #ffffff;
+  
+  padding-top: 80px;
+}
+
+/* Background ko dark karne ke liye overlay taake text saaf dikhayi de */
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.65);
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.hero-content h1 span {
+  color: #00bcd4; /* Navbar ke matching blue tone */
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  color: #d1d5db;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.btn-primary {
+  background-color: #00a8e8;
+  color: #ffffff;
+  padding: 12px 28px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #007ea7;
+}
+
+.btn-secondary {
+  border: 2px solid #ffffff;
+  color: #ffffff;
+  padding: 10px 26px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.btn-secondary:hover {
+  background-color: #ffffff;
+  color: #111111;
+}
+
+/* package.css */
+
+.packages-section {
+  padding: 80px 20px;
+  background-color: #0f1319;
+  color: #ffffff;
+}
+
+.packages-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-header h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.section-header h2 span {
+  color: #00bcd4;
+}
+
+.section-header p {
+  color: #9ca3af;
+  font-size: 1.1rem;
+}
+
+.packages-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.package-card {
+  background: #181d26;
+  border: 1px solid #2a3240;
+  border-radius: 12px;
+  padding: 35px 25px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.package-card:hover {
+  transform: translateY(-8px);
+  border-color: #00bcd4;
+}
+
+.card-badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background-color: rgba(0, 188, 212, 0.15);
+  color: #00bcd4;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 20px;
+}
+
+.package-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 8px;
+  padding-right: 50px;
+}
+
+.car-type {
+  color: #00bcd4;
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+}
+
+.price-tag {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 25px;
+}
+
+.package-features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 30px 0;
+  flex-grow: 1;
+}
+
+.package-features li {
+  color: #d1d5db;
+  font-size: 0.95rem;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+.btn-book-card {
+  display: block;
+  text-align: center;
+  background-color: #00bcd4;
+  color: #ffffff;
+  padding: 12px 0;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.btn-book-card:hover {
+  background-color: #008ba3;
+}
+
+/* Fleet.css */
+.fleet-section {
+  padding: 80px 20px;
+  background-color: #121721;
+  color: #ffffff;
+}
+
+.fleet-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-header h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.section-header h2 span {
+  color: #00bcd4;
+}
+
+.section-header p {
+  color: #9ca3af;
+  font-size: 1.1rem;
+}
+
+.fleet-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.fleet-card {
+  background: #181d26;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #2a3240;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.fleet-card:hover {
+  transform: translateY(-6px);
+  border-color: #00bcd4;
+}
+
+.fleet-image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+}
+
+.fleet-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.fleet-card:hover .fleet-image {
+  transform: scale(1.05);
+}
+
+.fleet-category {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  background: rgba(0, 0, 0, 0.75);
+  color: #00bcd4;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+
+.fleet-info {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.fleet-info h3 {
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+}
+
+.fleet-desc {
+  font-size: 0.9rem;
+  color: #9ca3af;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.fleet-specs {
+  display: flex;
+  justify-content: space-between;
+  background: #202734;
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  color: #e5e7eb;
+  margin-bottom: 20px;
+}
+
+.btn-book-fleet {
+  margin-top: auto;
+  display: block;
+  text-align: center;
+  border: 1px solid #00bcd4;
+  color: #00bcd4;
+  padding: 10px 0;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.btn-book-fleet:hover {
+  background-color: #00bcd4;
+  color: #ffffff;
+}
+
+/* Pagination Dots */
+.pagination-dots {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  border: none;
+  background-color: #374151;
+  cursor: pointer;
+  padding: 0;
+  transition: all 0.3s ease;
+}
+
+.dot.active {
+  background-color: #00bcd4;
+  transform: scale(1.3);
+  box-shadow: 0 0 8px rgba(0, 188, 212, 0.6);
+}
+/* about.css */
+
+.about-section {
+  padding: 85px 20px;
+  background-color: #0c0f14;
+  color: #ffffff;
+}
+
+.about-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.about-badge {
+  display: inline-block;
+  color: #00bcd4;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  margin-bottom: 12px;
+}
+
+.about-content h2 {
+  font-size: 2.3rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 18px;
+}
+
+.about-content h2 span {
+  color: #00bcd4;
+}
+
+.about-text {
+  color: #9ca3af;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+.about-highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.highlight-item {
+  display: flex;
+  gap: 12px;
+  background: #141923;
+  padding: 16px;
+  border-radius: 8px;
+  border: 1px solid #232b38;
+}
+
+.highlight-dot {
+  color: #00bcd4;
+  font-size: 1.1rem;
+  line-height: 1.2;
+}
+
+.highlight-item h4 {
+  font-size: 0.95rem;
+  margin-bottom: 5px;
+  color: #f3f4f6;
+}
+
+.highlight-item p {
+  font-size: 0.82rem;
+  color: #94a3b8;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.about-visual {
+  position: relative;
+}
+
+.about-image-card {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #232b38;
+}
+
+.about-image-card img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  display: block;
+}
+
+.experience-badge {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background: rgba(15, 19, 25, 0.9);
+  border: 1px solid #00bcd4;
+  backdrop-filter: blur(8px);
+  padding: 14px 20px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.experience-badge strong {
+  font-size: 1.6rem;
+  color: #00bcd4;
+  line-height: 1;
+}
+
+.experience-badge span {
+  font-size: 0.8rem;
+  color: #e2e8f0;
+  margin-top: 4px;
+}
+
+@media (max-width: 900px) {
+  .about-container {
+    grid-template-columns: 1fr;
+  }
+
+  .about-highlights-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Contact.css */
+
+.contact-section {
+  padding: 85px 20px;
+  background-color: #0b0e13;
+  color: #ffffff;
+}
+
+.contact-container {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.contact-card {
+  background: #141923;
+  border: 1px solid #232b38;
+  border-radius: 12px;
+  padding: 40px;
+}
+
+.contact-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 25px;
+  color: #00bcd4;
+  text-align: center;
+}
+
+.booking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.form-group label {
+  font-size: 0.9rem;
+  color: #cbd5e1;
+  font-weight: 500;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  background-color: #0f131a;
+  border: 1px solid #2c3545;
+  color: #ffffff;
+  padding: 12px 14px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #00bcd4;
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.btn-submit {
+  margin-top: 10px;
+  background-color: #25d366; /* WhatsApp Green */
+  color: #ffffff;
+  border: none;
+  padding: 14px 20px;
+  font-size: 1rem;
+  font-weight: 700;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-submit:hover {
+  background-color: #1eb954;
+}
+
+@media (max-width: 600px) {
+  .contact-card {
+    padding: 25px 18px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ABOUT US */
+.about-section {
+  width: 100%;
+  padding: 85px 0;
+  background-color: #0b0e13; /* Dark background jo contact aur body se match kare */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.about-container {
+  display: flex;
+  align-items: center;
+  max-width: 1200px;
+  width: 90%;
+  margin: 0 auto;
+  position: relative;
+}
+
+/* Left Image Box with subtle border */
+.about-image-box {
+  flex: 1;
+  max-width: 520px;
+  height: 420px;
+  z-index: 2;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #232b38;
+}
+
+.about-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Right Content Box - Dark Theme */
+.about-content {
+  flex: 1.2;
+  background-color: #141923; /* Same card dark background */
+  border: 1px solid #232b38;
+  padding: 60px 50px 60px 80px;
+  margin-left: -50px; /* Overlap effect */
+  border-radius: 8px;
+  color: #ffffff;
+  z-index: 1;
+}
+
+.about-tag {
+  display: block;
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+  color: #00bcd4; /* Brand Cyan Blue */
+}
+
+.about-content h2 {
+  font-size: 2.4rem;
+  font-weight: 800;
+  line-height: 1.25;
+  margin-bottom: 24px;
+  color: #ffffff;
+}
+
+.about-content p {
+  font-size: 1rem;
+  line-height: 1.65;
+  margin-bottom: 16px;
+  color: #94a3b8; /* Soft grey text */
+}
+
+.btn-read-more {
+  display: inline-block;
+  margin-top: 15px;
+  background-color: #00bcd4; /* Brand accent blue */
+  color: #0b0e13;
+  padding: 12px 28px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.btn-read-more:hover {
+  background-color: #ffffff;
+  color: #0b0e13;
+  box-shadow: 0 0 15px rgba(0, 188, 212, 0.4);
+}
+
+/* Mobile & Tablet Responsive */
+@media (max-width: 992px) {
+  .about-container {
+    flex-direction: column;
+  }
+
+  .about-image-box {
+    max-width: 100%;
+    width: 100%;
+    height: 320px;
+    margin-bottom: -40px;
+  }
+
+  .about-content {
+    width: 100%;
+    margin-left: 0;
+    padding: 60px 24px 35px;
+  }
+
+  .about-content h2 {
+    font-size: 1.8rem;
+  }
+}
